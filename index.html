@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>    
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Worksolv Ltd & BigChange: The Complete Solution</title>
+<meta name="description" content="A tailored proposal for Worksolv Ltd to replace Joblogic with BigChange's proven field service management platform.">
+<meta name="author" content="Emilio Lavia, BigChange">
+
+<!-- SEO & Social Sharing -->
+<meta property="og:title" content="Worksolv Ltd & BigChange: The Complete Solution">
+<meta property="og:description" content="An interactive proposal showing how BigChange solves disjointed workflows, scheduling inefficiencies, and financial visibility gaps.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://i.postimg.cc/9QYhwmgK/Big-Change-Logo1.png">
+
+<!-- Inline CSS for Single-File Deployment -->
+<style>
+/* CSS Reset & Base Styles */
+:root {
+/* Brand Colors */
+--bc-energy-blue: #0072CE;
+--bc-navy: #0A2240;
+--bc-navy-gradient: linear-gradient(135deg, #0A2240 0%, #153E75 100%);
+--bc-green: #28E289;
+--bc-orange: #FF6B00;
+--bc-light-grey: #F8FAFC;
+--bc-charcoal: #1E293B;
+--bc-white: #FFFFFF;
+--bc-red: #E02B20;
+
+/* Spacing & Sizing Tokens */
+--spacing-1: 0.25rem;
+--spacing-2: 0.5rem;
+--spacing-4: 1rem;
+--spacing-6: 1.5rem;
+--spacing-8: 2rem;
+--spacing-12: 3rem;
+--spacing-16: 4rem;
+
+/* Other Design Tokens */
+--border-radius: 1rem;
+--box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1);
+--transition-speed: 0.3s;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+background-color: var(--bc-white);
+color: var(--bc-charcoal);
+line-height: 1.6;
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+
+/* General Layout & Typography */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--spacing-6); }
+section { padding: var(--spacing-16) 0; }
+h1, h2, h3, h4 { color: var(--bc-navy); line-height: 1.2; margin-bottom: var(--spacing-4); font-weight: 800;}
+h1 { font-size: 3rem; letter-spacing: -0.02em; }
+h2 { font-size: 2.25rem; letter-spacing: -0.01em;}
+h3 { font-size: 1.5rem; }
+a { color: var(--bc-energy-blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.section-title { text-align: center; margin-bottom: var(--spacing-12); max-width: 800px; margin-left: auto; margin-right: auto;}
+.section-title p { font-size: 1.125rem; color: #475569; }
+.section-title .icon {
+color: var(--bc-energy-blue);
+width: 48px;
+height: 48px;
+margin: 0 auto var(--spacing-4);
+}
+.chip {
+display: inline-block;
+padding: var(--spacing-1) var(--spacing-2);
+font-size: 0.8rem;
+font-weight: 600;
+border-radius: 9999px;
+background-color: #E2E8F0;
+color: var(--bc-navy);
+}
+
+/* Hero Section */
+#hero {
+background: var(--bc-navy-gradient);
+color: var(--bc-white);
+padding-top: var(--spacing-16);
+padding-bottom: 8rem;
+text-align: center;
+position: relative;
+}
+#hero h1, #hero h2, #hero p { color: var(--bc-white); }
+#hero .subhead { font-size: 1.25rem; max-width: 750px; margin: var(--spacing-4) auto var(--spacing-8); opacity: 0.9; font-weight: 400; line-height: 1.6;}
+.cta-buttons { display: flex; justify-content: center; gap: var(--spacing-4); flex-wrap: wrap; }
+.btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+padding: 1rem 2rem;
+border-radius: 50px;
+font-weight: 700;
+text-decoration: none;
+transition: all var(--transition-speed);
+border: 2px solid transparent;
+cursor: pointer;
+font-size: 1.125rem;
+}
+.btn-primary { background-color: var(--bc-green); color: var(--bc-navy); }
+.btn-primary:hover { background-color: #20c075; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(40, 226, 137, 0.3); }
+.btn-secondary { background-color: transparent; color: var(--bc-white); border-color: rgba(255,255,255,0.3); }
+.btn-secondary:hover { background-color: rgba(255,255,255,0.1); border-color: var(--bc-white); }
+
+/* Video Embed Section */
+#video-section {
+margin-top: -6rem; 
+padding-bottom: var(--spacing-16);
+position: relative;
+z-index: 10;
+}
+.video-grid {
+display: grid;
+grid-template-columns: 1fr;
+gap: var(--spacing-8);
+max-width: 900px;
+margin: 0 auto;
+}
+.video-wrapper {
+position: relative;
+padding-bottom: 56.25%; 
+height: 0;
+overflow: hidden;
+border-radius: var(--border-radius);
+box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+border: 8px solid var(--bc-white);
+background-color: #000;
+}
+.video-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: 0;
+}
+
+/* Current -> Future Section */
+.infographic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-8); align-items: stretch; }
+.state-card { background-color: var(--bc-white); padding: var(--spacing-8); border-radius: var(--border-radius); border: 1px solid #E2E8F0; box-shadow: var(--box-shadow);}
+.state-card h3 { display: flex; align-items: center; gap: var(--spacing-4); border-bottom: 2px solid #F1F5F9; padding-bottom: var(--spacing-4);}
+.state-card ul { list-style: none; margin-top: var(--spacing-6); }
+.state-card li { padding-left: 2.5rem; position: relative; margin-bottom: var(--spacing-6); font-size: 1.05rem; }
+.state-card li::before {
+content: '';
+position: absolute;
+left: 0;
+top: 6px;
+width: 24px;
+height: 24px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+font-size: 14px;
+font-weight: bold;
+}
+.state-card.current { background-color: #FEF2F2; border-color: #FECACA;}
+.state-card.current li::before { background-color: var(--bc-red); content: '✕'; }
+.state-card.future { background-color: #F0FDF4; border-color: #BBF7D0;}
+.state-card.future li::before { background-color: var(--bc-green); content: '✓'; color: var(--bc-navy); }
+
+/* Business Case Section */
+.meddic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--spacing-8); }
+.meddic-card { background-color: var(--bc-white); padding: var(--spacing-8); border-radius: var(--border-radius); box-shadow: var(--box-shadow); border: 1px solid #E2E8F0; transition: transform 0.3s ease;}
+.meddic-card:hover { transform: translateY(-5px); }
+.meddic-card h4 { color: var(--bc-energy-blue); font-size: 1.25rem; display: flex; align-items: center; gap: var(--spacing-2); margin-bottom: var(--spacing-4);}
+.meddic-card h4 .icon { width: 28px; height: 28px; }
+.meddic-card p { font-size: 1.05rem; color: #475569; margin-bottom: var(--spacing-4);}
+.meddic-card ul { list-style-position: inside; padding-left: 0; color: #475569;}
+.meddic-card li { margin-bottom: 0.5rem; }
+.highlight-text { background-color: #FEF3C7; padding: 2px 6px; border-radius: 4px; color: #92400E; font-weight: 600;}
+
+/* Commercials Section */
+.commercial-card {
+background: var(--bc-navy);
+color: var(--bc-white);
+border-radius: var(--border-radius);
+padding: var(--spacing-8);
+margin-top: var(--spacing-12);
+box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+display: flex;
+flex-direction: column;
+gap: var(--spacing-6);
+}
+.commercial-card h3 { color: var(--bc-green); margin-bottom: 0; }
+.commercial-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-4); }
+.commercial-list li { display: flex; align-items: flex-start; gap: var(--spacing-2); font-size: 1.1rem; }
+.commercial-list .icon { color: var(--bc-green); width: 24px; height: 24px; flex-shrink: 0; margin-top: 3px; }
+.price-tag { font-size: 2.5rem; font-weight: 800; color: var(--bc-white); display: flex; align-items: center; gap: var(--spacing-4); }
+.price-tag strike { color: #64748B; font-size: 1.5rem; font-weight: 500; }
+
+/* ROI Calculator Section */
+#roi { background-color: var(--bc-light-grey); color: var(--bc-charcoal); }
+.calculator-wrapper {
+display: grid;
+grid-template-columns: 1fr 1.2fr;
+gap: var(--spacing-8);
+background-color: var(--bc-white);
+color: var(--bc-charcoal);
+padding: var(--spacing-8);
+border-radius: var(--border-radius);
+box-shadow: var(--box-shadow);
+border: 1px solid #E2E8F0;
+}
+.calculator-input { margin-bottom: var(--spacing-6); }
+.calculator-input label { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: var(--spacing-4); font-size: 1.1rem;}
+.calculator-input label span:last-child { color: var(--bc-energy-blue); background: #EFF6FF; padding: 4px 12px; border-radius: 20px;}
+input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 8px; background: #E2E8F0; border-radius: 5px; outline: none; transition: opacity 0.2s; }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 24px; height: 24px; background: var(--bc-energy-blue); cursor: pointer; border-radius: 50%; box-shadow: 0 2px 6px rgba(0,0,0,0.2);}
+.roi-results { text-align: center; display: flex; flex-direction: column; justify-content: center;}
+.total-savings { font-size: 4rem; font-weight: 800; color: var(--bc-green); line-height: 1; margin-bottom: var(--spacing-2); letter-spacing: -0.05em;}
+#assumptions-container {margin-top: var(--spacing-8);background-color: #F8FAFC;border: 1px solid #E2E8F0;padding: var(--spacing-6);border-radius: var(--border-radius);}
+#assumptions-list {display: grid;grid-template-columns: 1fr;gap: var(--spacing-2);}
+#assumptions-list p { font-size: 0.9rem; font-weight: 500; color: #64748B;}
+
+/* SVG Donut Chart */
+.donut-chart-container { position: relative; width: 220px; height: 220px; margin: var(--spacing-6) auto; }
+.donut-chart { transform: rotate(-90deg); border-radius: 50%; }
+.donut-segment { fill: none; stroke-width: 18; transition: stroke-dashoffset 0.5s ease-in-out; }
+.donut-legend { list-style: none; display: flex; justify-content: center; gap: var(--spacing-6); flex-wrap: wrap; margin-top: var(--spacing-4); }
+.donut-legend li { display: flex; align-items: center; gap: var(--spacing-2); font-size: 0.95rem; font-weight: 500;}
+.legend-dot { width: 14px; height: 14px; border-radius: 50%; }
+
+.calculation-breakdown { display: flex; flex-direction: column; gap: var(--spacing-4); margin-top: var(--spacing-8); text-align: left;}
+details {background-color: var(--bc-white); border: 1px solid #E2E8F0; border-radius: 8px; overflow: hidden;}
+summary {padding: 1rem; cursor: pointer; display: flex; justify-content: space-between; font-weight: 600; background: #F8FAFC; outline: none;}
+summary::-webkit-details-marker { display: none; }
+details p { padding: 1rem; border-top: 1px solid #E2E8F0; font-size: 0.95rem; color: #475569; margin: 0;}
+
+/* Next Steps Section */
+#next-steps {
+background-color: var(--bc-navy);
+padding-top: var(--spacing-12);
+padding-bottom: var(--spacing-16);
+text-align: center;
+}
+.next-steps-card {
+background-color: var(--bc-white);
+color: var(--bc-charcoal);
+border-radius: var(--border-radius);
+padding: var(--spacing-8);
+max-width: 800px;
+margin: 0 auto;
+box-shadow: var(--box-shadow);
+border-top: 6px solid var(--bc-energy-blue);
+text-align: left;
+}
+.next-steps-card h3 {color: var(--bc-navy);font-size: 2rem;margin-bottom: var(--spacing-4); text-align: center;}
+.next-steps-card > p {font-size: 1.125rem;margin-bottom: var(--spacing-6); text-align: center; color: #475569;}
+.step-item { display: flex; gap: var(--spacing-4); margin-bottom: var(--spacing-6); align-items: flex-start;}
+.step-number { background: var(--bc-energy-blue); color: white; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;}
+.step-content h4 { margin-bottom: 0.25rem; font-size: 1.125rem; color: var(--bc-navy);}
+.step-content p { color: #475569; font-size: 1rem; margin: 0;}
+
+/* Footer */
+footer { background-color: #051324; color: #94A3B8; padding: var(--spacing-12) 0 var(--spacing-8); font-size: 0.95rem; text-align: center;}
+footer h3 { color: var(--bc-white); margin-bottom: var(--spacing-4); font-size: 1.5rem;}
+footer p { max-width: 600px; margin: 0 auto var(--spacing-4); line-height: 1.6;}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+.infographic-grid, .calculator-wrapper { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+h1 { font-size: 2.25rem; }
+#hero h1 { font-size: 2.5rem; }
+section { padding: var(--spacing-12) 0; }
+#video-section { margin-top: -3rem; }
+.price-tag { flex-direction: column; align-items: flex-start; gap: 0; }
+}
+</style>
+</head>
+<body>
+<main>
+
+<section id="hero">
+<div class="container">
+<div style="display: flex; justify-content: center; align-items: center; margin-bottom: 2rem; gap: 1.5rem;">
+<img src="https://i.ibb.co/LDsvKRR6/image.png" alt="Worksolv Logo" style="height: 54px; object-fit: contain;">
+<span style="color: rgba(255,255,255,0.3); font-size: 1.5rem; font-weight: 300;">✕</span>
+<img src="https://i.postimg.cc/ydbgqXFm/Big-Change-White.png" alt="BigChange Logo" style="height: 54px; object-fit: contain;">
+</div>
+<h1>From Workarounds to Workflows</h1>
+<p class="subhead">Stop fighting disjointed systems. Eliminate click-fatigue, consolidate your multi-visit jobs, and unlock total clarity with a platform built for high-volume service.</p>
+<div class="cta-buttons">
+<a href="#business-case" class="btn btn-primary">The Business Case</a>
+<a href="#commercials" class="btn btn-secondary" style="background: rgba(255,255,255,0.1);">View Commercials</a>
+</div>
+</div>
+</section>
+
+<!-- Embedded Video Section -->
+<section id="video-section">
+<div class="container">
+<div class="video-grid">
+<div>
+<div class="video-wrapper">
+<iframe src="https://copilot.clari.com/guest/sharedCall/69aa9b77fb57487792ed8097?callId=e9c2f85f-8f84-48b5-97e2-b2024c8c18d3&callTitle=BigChange%20Demonstration%20for%20Worksolv%20Ltd" title="Commercial Alignment Call" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+</div>
+</div>
+</section>
+
+<section id="business-case" style="background-color: var(--bc-light-grey);">
+<div class="container">
+<div class="section-title">
+<svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+</svg>
+<h2>Solving The "Too Many Clicks" Problem</h2>
+<p>Your 10-second phone response is one of your key differentiators. Don't risk it by having your team click through 5 tabs to find job history. Here’s how BigChange fixes it.</p>
+</div>
+<div class="meddic-grid">
+<div class="meddic-card">
+<h4>
+<svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" d="M15.75 5.25a3 3 0 013 3m3 0a6 6 0 01-7.029 5.912c-.563-.097-1.159.026-1.563.43L10.5 17.25H8.25v2.25H6v2.25H2.25v-2.818c0-.597.237-1.17.659-1.591l6.499-6.499c.404-.404.527-1 .43-1.563A6 6 0 1121.75 8.25z" />
+</svg>
+For Alison: Rapid Scheduling
+</h4>
+<p>The Map Intelligence you loved, supercharged for real-world service friction.</p>
+<ul>
+<li><strong>Schedule All:</strong> Assign 300+ jobs instantly using custom constraints.</li>
+<li><strong>Two-Way SMS (Labs):</strong> Message clients directly; diary updates automatically upon reply.</li>
+<li><strong>Geofenced Auto-Start:</strong> Trigger job starts automatically upon site arrival for flawless time-tracking.</li>
+</ul>
+</div>
+<div class="meddic-card">
+<h4>
+<svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+</svg>
+For Danny: Advanced Financials
+</h4>
+<p>Superior financial reporting, tailored entirely to your specific metrics.</p>
+<ul>
+<li><strong>Data as a Service (DaaS):</strong> Build high-performance custom dashboards for powerful Snowflake/PowerBI reporting.</li>
+<li><strong>Job Financials Dashboard:</strong> Instant visibility into cost, margin, and time remaining on active group jobs.</li>
+<li><strong>Zero Integration:</strong> Out-of-the-box Xero sync for smooth site-to-bank reconciliation.</li>
+</ul>
+</div>
+<div class="meddic-card">
+<h4>
+<svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+</svg>
+For Uriel: Scaling Without Friction
+</h4>
+<p>Software that molds to your business, not the other way around.</p>
+<ul>
+<li><strong>Configurable SOPs:</strong> BigChange adapts to Worksolv's exact workflows—run your business remotely with confidence.</li>
+<li><strong>Group Jobs:</strong> Tie surveys, return visits, quotes, and invoices into ONE master record.</li>
+<li><strong>AI Summaries:</strong> Engineers get instant AI briefings on the last 5 visits upon arrival.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="current-future">
+<div class="container">
+<div class="section-title">
+<h2>High-Volume Jobbing vs. Heavy Project Management</h2>
+<p>Simpro is built for rigid, heavy project management. Worksolv is a rapid-response, <strong>Service-First</strong> company. You need speed, flexibility, and immediate visibility.</p>
+</div>
+<div class="infographic-grid">
+<div class="state-card current">
+<h3>Rigid Alternatives (Simpro/Joblogic)</h3>
+<ul>
+<li><strong>Fixed Workflows:</strong> Forced paths require manual workarounds.</li>
+<li><strong>Disconnected Tracking:</strong> Bolt-on vehicle tracking lacks job integration.</li>
+<li><strong>Fragmented History:</strong> Multi-visit jobs splinter into separate tickets.</li>
+<li><strong>Manual Admin Burden:</strong> Heavy reliance on manual scheduling and timesheet corrections.</li>
+</ul>
+</div>
+<div class="state-card future">
+<h3>The BigChange Standard</h3>
+<ul>
+<li><strong>Architectural Flexibility:</strong> Custom automations match Worksolv's exact SOPs.</li>
+<li><strong>Native Telematics:</strong> Geofencing ensures flawless profitability data.</li>
+<li><strong>Unified 'Group Jobs':</strong> One seamless thread from initial call to final invoice.</li>
+<li><strong>DaaS Reporting Engine:</strong> Enterprise-grade data control via PowerBI.</li>
+</ul>
+</div>
+</div>
+
+<div id="commercials" class="commercial-card">
+<h3>Your Exclusive Commercial Package</h3>
+<p style="font-size: 1.1rem; max-width: 800px; margin-bottom: 1rem;">As agreed with Serge and Emilio, here is your guaranteed package to migrate Worksolv back to BigChange before current licenses expire.</p>
+<div class="price-tag">
+<strike>£79.95</strike> £50.00 <span style="font-size: 1.25rem; font-weight: 500;">/ user / month</span>
+</div>
+<ul class="commercial-list">
+<li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 11.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z" clip-rule="evenodd" /></svg> Zero Upfront Costs & Flexible Financing</li>
+<li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 11.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z" clip-rule="evenodd" /></svg> Data-as-a-Service (DAS) Engine Included</li>
+<li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 11.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z" clip-rule="evenodd" /></svg> Xero Accounting Integration Included</li>
+<li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 11.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z" clip-rule="evenodd" /></svg> Elite Support Tier Guarantee</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="roi">
+<div class="container">
+<div class="section-title">
+<svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="color: var(--bc-green);">
+<path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+</svg>
+<h2>The ROI of Switching Back</h2>
+<p>Forecast the hard financial value of upgrading to BigChange.</p>
+</div>
+<div class="calculator-wrapper">
+<div class="calculator-inputs">
+<h3 style="margin-bottom: var(--spacing-6); color: var(--bc-navy);">Your Business Inputs</h3>
+<div>
+<div class="calculator-input">
+<label for="engineers"><span>Field Engineers (Vans)</span><span id="engineers-value">6</span></label>
+<input type="range" id="engineers" min="2" max="30" value="6">
+</div>
+<div class="calculator-input">
+<label for="jobsPerDay"><span>Avg Jobs per Day</span><span id="jobsPerDay-value">4</span></label>
+<input type="range" id="jobsPerDay" min="1" max="10" value="4" step="1">
+</div>
+<div class="calculator-input">
+<label for="officeStaff"><span>Back Office Staff</span><span id="officeStaff-value">4</span></label>
+<input type="range" id="officeStaff" min="1" max="10" value="4">
+</div>
+<div class="calculator-input">
+<label for="officeSalary"><span>Avg Office Salary (£)</span><span id="officeSalary-value">£28,000</span></label>
+<input type="range" id="officeSalary" min="20000" max="50000" value="28000" step="1000">
+</div>
+</div>
+
+<div id="assumptions-container">
+<h4 style="margin-bottom: var(--spacing-2); color: var(--bc-navy);">Industry Baselines</h4>
+<div id="assumptions-list">
+<p>✓ Field Gain: +15% (Optimized routing)</p>
+<p>✓ Admin Reduction: -20% (Automated scheduling)</p>
+<p>✓ Fuel Savings: -12% (Native geofencing)</p>
+</div>
+</div>
+</div>
+
+<div class="roi-results">
+<div>
+<h3 style="color: var(--bc-navy); margin-bottom: var(--spacing-2);">Estimated Annual Value</h3>
+<p class="total-savings" id="total-savings">£0</p>
+<p style="color: #64748B; font-weight: 500;">Total Bottom-Line Impact</p>
+</div>
+<div>
+<div class="donut-chart-container">
+<svg id="savingsChart" class="donut-chart" width="100%" height="100%" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="40" fill="transparent" stroke="#E2E8F0" stroke-width="15"></circle>
+<circle id="donut-engineer" class="donut-segment" cx="50" cy="50" r="40" stroke-dasharray="0 251.2" stroke-dashoffset="0" stroke="var(--bc-energy-blue)"></circle>
+<circle id="donut-office" class="donut-segment" cx="50" cy="50" r="40" stroke-dasharray="0 251.2" stroke-dashoffset="0" stroke="var(--bc-green)"></circle>
+<circle id="donut-fuel" class="donut-segment" cx="50" cy="50" r="40" stroke-dasharray="0 251.2" stroke-dashoffset="0" stroke="var(--bc-orange)"></circle>
+</svg>
+</div>
+<ul class="donut-legend">
+<li><span class="legend-dot" style="background-color: var(--bc-energy-blue);"></span>Capacity</li>
+<li><span class="legend-dot" style="background-color: var(--bc-green);"></span>Admin</li>
+<li><span class="legend-dot" style="background-color: var(--bc-orange);"></span>Fuel</li>
+</ul>
+</div>
+
+<div class="calculation-breakdown">
+<details>
+<summary><span>Recovered Billable Capacity</span><span id="engineer-savings-total" style="color:var(--bc-energy-blue);">£0</span></summary>
+<p id="engineer-calc-details">Calculation details here.</p>
+</details>
+<details>
+<summary><span>Admin Time Repurposed</span><span id="office-savings-total" style="color:var(--bc-green);">£0</span></summary>
+<p id="office-calc-details">Calculation details here.</p>
+</details>
+<details>
+<summary><span>Fleet Fuel Savings</span><span id="fuel-savings-total" style="color:var(--bc-orange);">£0</span></summary>
+<p id="fuel-calc-details">Calculation details here.</p>
+</details>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Next Steps Section -->
+<section id="next-steps">
+<div class="container">
+<div class="next-steps-card">
+<h3>Suggested Next Steps</h3>
+<p>Thank you for a transparent and productive session.</p>
+<div style="margin-top: 2rem;">
+<div class="step-item">
+<div class="step-number">1</div>
+<div class="step-content">
+<h4>Internal Review</h4>
+<p>Align internally</p>
+</div>
+</div>
+<div class="step-item">
+<div class="step-number">2</div>
+<div class="step-content">
+<h4>Review E-Document</h4>
+<p>Review e-document provided by Emilio</p>
+</div>
+</div>
+<div class="step-item">
+<div class="step-number">3</div>
+<div class="step-content">
+<h4>Kick-off</h4>
+<p>Emilio will confirm timeframes to access your BigChange environment and arrange your Account Management introduction to ensure you're fully migrated before month-end</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p>Let's get Worksolv Ltd back on BigChange. Serge and Emilio are standing by.</p>
+<p style="opacity: 0.5; margin-top: var(--spacing-8); font-size: 0.85rem;">Prepared confidentially for Worksolv Ltd. &copy; 2026 BigChange. All rights reserved.</p>
+</div>
+</footer>
+</main>
+
+<script>
+// Logic for ROI Calculator
+document.addEventListener('DOMContentLoaded', () => {
+const engineersInput = document.getElementById('engineers');
+const jobsPerDayInput = document.getElementById('jobsPerDay');
+const officeStaffInput = document.getElementById('officeStaff');
+const officeSalaryInput = document.getElementById('officeSalary');
+
+const engineersValue = document.getElementById('engineers-value');
+const jobsPerDayValue = document.getElementById('jobsPerDay-value');
+const officeStaffValue = document.getElementById('officeStaff-value');
+const officeSalaryValue = document.getElementById('officeSalary-value');
+
+const totalSavingsDisplay = document.getElementById('total-savings');
+const engineerSavingsDisplay = document.getElementById('engineer-savings-total');
+const officeSavingsDisplay = document.getElementById('office-savings-total');
+const fuelSavingsDisplay = document.getElementById('fuel-savings-total');
+
+const engineerDetails = document.getElementById('engineer-calc-details');
+const officeDetails = document.getElementById('office-calc-details');
+const fuelDetails = document.getElementById('fuel-calc-details');
+
+const donutEngineer = document.getElementById('donut-engineer');
+const donutOffice = document.getElementById('donut-office');
+const donutFuel = document.getElementById('donut-fuel');
+
+function updateCalculator() {
+const numEngineers = parseInt(engineersInput.value);
+const numJobs = parseInt(jobsPerDayInput.value);
+const numOffice = parseInt(officeStaffInput.value);
+const salaryOffice = parseInt(officeSalaryInput.value);
+
+// Update UI values
+engineersValue.textContent = numEngineers;
+jobsPerDayValue.textContent = numJobs;
+officeStaffValue.textContent = numOffice;
+officeSalaryValue.textContent = `£${salaryOffice.toLocaleString()}`;
+
+// Assumptions
+const engineerHourlyRate = 35; // Assumed hourly cost/value to business
+const productivityGain = 0.15; // 15% gain
+const workingDays = 252; // Approx working days per year
+const fuelCostPerYear = 4500; // Avg fuel spend per van
+const fuelSavingsPct = 0.12; // 12% saving
+const officeEfficiency = 0.20; // 20% admin reduction
+
+// Calculations
+const dailyEngineerSaving = (8 * productivityGain) * engineerHourlyRate;
+const annualEngineerSaving = dailyEngineerSaving * workingDays * numEngineers;
+
+const annualOfficeSaving = (salaryOffice * officeEfficiency) * numOffice;
+
+const annualFuelSaving = (fuelCostPerYear * fuelSavingsPct) * numEngineers;
+
+const totalAnnualSaving = annualEngineerSaving + annualOfficeSaving + annualFuelSaving;
+
+// Update Text Displays
+totalSavingsDisplay.textContent = `£${Math.round(totalAnnualSaving).toLocaleString()}`;
+engineerSavingsDisplay.textContent = `£${Math.round(annualEngineerSaving).toLocaleString()}`;
+officeSavingsDisplay.textContent = `£${Math.round(annualOfficeSaving).toLocaleString()}`;
+fuelSavingsDisplay.textContent = `£${Math.round(annualFuelSaving).toLocaleString()}`;
+
+// Update Details Text
+engineerDetails.textContent = `Based on ${numEngineers} engineers gaining 15% more capacity to fit in 1 extra job, valued at £${engineerHourlyRate}/hr over ${workingDays} days.`;
+officeDetails.textContent = `Based on freeing up 20% of admin time for ${numOffice} office staff (avg salary £${salaryOffice.toLocaleString()}).`;
+fuelDetails.textContent = `Based on a 12% reduction in mileage for ${numEngineers} vans due to optimized map routing.`;
+
+// Update Chart Segments
+const total = totalAnnualSaving || 1; // prevent divide by zero
+const engPct = annualEngineerSaving / total;
+const offPct = annualOfficeSaving / total;
+const fuelPct = annualFuelSaving / total;
+
+const circumference = 251.2;
+
+const engDash = engPct * circumference;
+donutEngineer.style.strokeDasharray = `${engDash} ${circumference}`;
+
+const offDash = offPct * circumference;
+donutOffice.style.strokeDasharray = `${offDash} ${circumference}`;
+donutOffice.style.strokeDashoffset = -engDash;
+
+const fuelDash = fuelPct * circumference;
+donutFuel.style.strokeDasharray = `${fuelDash} ${circumference}`;
+donutFuel.style.strokeDashoffset = -(engDash + offDash);
+}
+
+engineersInput.addEventListener('input', updateCalculator);
+jobsPerDayInput.addEventListener('input', updateCalculator);
+officeStaffInput.addEventListener('input', updateCalculator);
+officeSalaryInput.addEventListener('input', updateCalculator);
+
+updateCalculator(); // Initialize on load
+});
+</script>
+</body>
+</html>
